@@ -1,5 +1,4 @@
-# COMP639S1_Project_2_Group_AQ 
-## AgriHire Solutions Equipment and Order Management System
+# AgriHire Solutions Equipment and Order Management System 
 
 ## New proposed packages
 ### WTForms
